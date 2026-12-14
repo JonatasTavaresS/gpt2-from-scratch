@@ -1,0 +1,157 @@
+{
+  "seed": 123,
+  "device": {
+    "device": "cuda",
+    "name": "Tesla T4",
+    "torch_version": "2.14.1+cu130"
+  },
+  "vocab_size": 16000,
+  "eot_id": 0,
+  "val_fertility_scope": "amostra de 200,000 chars de val.txt",
+  "val_fertility": {
+    "n_palavras": 29915,
+    "n_tokens": 42604,
+    "n_bytes": 206665,
+    "tokens_por_palavra": 1.4241684773524987,
+    "bytes_por_token": 4.850835602290864
+  },
+  "examples": [
+    {
+      "texto": "Este trabalho tem como objetivo analisá-lo à luz da literatura.",
+      "n_tokens": 14,
+      "ids": [
+        2449,
+        556,
+        602,
+        361,
+        873,
+        991,
+        300,
+        13,
+        419,
+        442,
+        3909,
+        313,
+        1494,
+        14
+      ],
+      "tokens": [
+        "Este",
+        " trabalho",
+        " tem",
+        " como",
+        " objetivo",
+        " analis",
+        "á",
+        "-",
+        "lo",
+        " à",
+        " luz",
+        " da",
+        " literatura",
+        "."
+      ],
+      "roundtrip_exato": true
+    },
+    {
+      "texto": "É preciso dá-lo como referência acadêmica (SILVA, 2023) e desenvolvê-lo.",
+      "n_tokens": 19,
+      "ids": [
+        2455,
+        3743,
+        3132,
+        13,
+        419,
+        361,
+        3370,
+        3629,
+        328,
+        3881,
+        12,
+        4177,
+        9,
+        265,
+        531,
+        8444,
+        13,
+        419,
+        14
+      ],
+      "tokens": [
+        "É",
+        " preciso",
+        " dá",
+        "-",
+        "lo",
+        " como",
+        " referência",
+        " acadêmica",
+        " (",
+        "SILVA",
+        ",",
+        " 2023",
+        ")",
+        " e",
+        " desenvol",
+        "vê",
+        "-",
+        "lo",
+        "."
+      ],
+      "roundtrip_exato": true
+    },
+    {
+      "texto": "Nos últimos anos,",
+      "n_tokens": 4,
+      "ids": [
+        4058,
+        2435,
+        1008,
+        12
+      ],
+      "tokens": [
+        "Nos",
+        " últimos",
+        " anos",
+        ","
+      ],
+      "roundtrip_exato": true
+    },
+    {
+      "texto": "Este trabalho tem como objetivo",
+      "n_tokens": 5,
+      "ids": [
+        2449,
+        556,
+        602,
+        361,
+        873
+      ],
+      "tokens": [
+        "Este",
+        " trabalho",
+        " tem",
+        " como",
+        " objetivo"
+      ],
+      "roundtrip_exato": true
+    },
+    {
+      "texto": "No contexto brasileiro,",
+      "n_tokens": 4,
+      "ids": [
+        1036,
+        978,
+        1770,
+        12
+      ],
+      "tokens": [
+        "No",
+        " contexto",
+        " brasileiro",
+        ","
+      ],
+      "roundtrip_exato": true
+    }
+  ]
+}

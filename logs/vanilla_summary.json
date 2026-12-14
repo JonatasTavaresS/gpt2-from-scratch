@@ -1,0 +1,44 @@
+{
+  "model": "vanilla",
+  "seed": 123,
+  "device": {
+    "device": "cuda",
+    "name": "Tesla T4",
+    "torch_version": "2.14.1+cu130"
+  },
+  "use_amp_fp16": true,
+  "use_compile": true,
+  "model_config": {
+    "vocab_size": 16000,
+    "context_length": 256,
+    "emb_dim": 256,
+    "n_heads": 4,
+    "n_layers": 4,
+    "drop_rate": 0.1,
+    "qkv_bias": false,
+    "ff_hidden_dim": 1024,
+    "norm_type": "layernorm",
+    "ff_type": "gelu",
+    "num_experts": 0,
+    "top_k": 0,
+    "use_flash": true,
+    "model_name": "vanilla"
+  },
+  "params_total": 11414016,
+  "params_active_per_token": 11414016,
+  "steps": 1675,
+  "tokens_trained": 27443200,
+  "wall_time_s": 207.53,
+  "throughput_tokens_per_sec": 132238.5,
+  "peak_memory_mb": 3801.6,
+  "final_val_loss": 5.0274,
+  "final_val_perplexity": 152.53,
+  "final_val_bpb": 1.4498,
+  "checkpoint_final": "/content/drive/MyDrive/Atividade1_checkpoints/vanilla_final.pt",
+  "checkpoint_sha256": "94b3bda6cbae2bc12f48f81325d1c6a5f38cd01f8b002d447583fdc0732a0ad2",
+  "generated_samples": {
+    "Nos últimos anos,": "Nos últimos anos, a sua origem e a partir do que no contexto histórico, sendo que os impactos ambientais e a qualidade das atividades realizadas ao ensino da gestão da Educação Básica, em Educação Infantil.\n\nA educação brasileira é a leitura é uma abordagem baseada no ensino de Educação Física, em que se apresenta, no ensino",
+    "Este trabalho tem como objetivo": "Este trabalho tem como objetivo principal objetivo analisar os professores e, não se tratar da formação de um ambiente escolar.\n\nA proposta visa que a formação docente é necessário compreender a escola, com que as concepções e aprendizagem de ensino e que se fala, o ensino de aula em sala de ensino, como as questões que é um",
+    "No contexto brasileiro,": "No contexto brasileiro, com ênfase para a criação de dados para a realização de dados para o desenvolvimento de dados.\n\nA pesquisa teve como objetivo analisar o desenvolvimento de um estudo deste capítulo, apresentamos a pesquisa bibliográfica, onde as estratégias as conclusões propostas de desenvolvimento de uso do estágio de estudo da gestão e a elaboração de modelos"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "model": "moe_active",
+  "seed": 123,
+  "device": {
+    "device": "cuda",
+    "name": "Tesla T4",
+    "torch_version": "2.14.1+cu130"
+  },
+  "use_amp_fp16": true,
+  "use_compile": true,
+  "model_config": {
+    "vocab_size": 16000,
+    "context_length": 256,
+    "emb_dim": 256,
+    "n_heads": 4,
+    "n_layers": 4,
+    "drop_rate": 0.1,
+    "qkv_bias": false,
+    "ff_hidden_dim": 512,
+    "norm_type": "layernorm",
+    "ff_type": "moe",
+    "num_experts": 8,
+    "top_k": 2,
+    "use_flash": true,
+    "model_name": "moe_active"
+  },
+  "params_total": 17733120,
+  "params_active_per_token": 11423232,
+  "steps": 1675,
+  "tokens_trained": 27443200,
+  "wall_time_s": 294.62,
+  "throughput_tokens_per_sec": 93149.2,
+  "peak_memory_mb": 4230.5,
+  "final_val_loss": 4.9338,
+  "final_val_perplexity": 138.91,
+  "final_val_bpb": 1.4228,
+  "checkpoint_final": "/content/drive/MyDrive/Atividade1_checkpoints/moe_active_final.pt",
+  "checkpoint_sha256": "17eda35dd9cac6bd2a47bf1eafb064f89cff1df032d321965469d53b2bba9f5c",
+  "generated_samples": {
+    "Nos últimos anos,": "Nos últimos anos, a sua origem e a partir da comunidade no Brasil/2019, desde os impactos ambientais e a qualidade das atividades realizadas ao seu ambiente, da qualidade, por sua qualidade em grande maioria das instituições de saúde nas regiões áridas, bem como, e às gerações e com alto grau de saúde (S, 2009",
+    "Este trabalho tem como objetivo": "Este trabalho tem como objetivo principal objetivo geral deste trabalho é, com o presente trabalho pedagógico, foi a partir da pesquisa, abordando a partir das entrevistas semiestruturadas no estágio, a metodologia do capítulo 5 apresenta uma contextualização dos objetivos específicos do que apresentamos os capítulos.<|endoftext|>A partir do estudo busca-se como objetivo geral e a importância",
+    "No contexto brasileiro,": "No contexto brasileiro, a construção da qualidade da saúde e da qualidade do seu desenvolvimento do solo, a qualidade dos serviços, sendo considerada como o estudo da água, como de consumo humano e desenvolvimento de alimentos (NANHEL, 2006).\n\nDessa forma, a utilização de resíduos sólidos e os índices de animais são"
+  }
+}

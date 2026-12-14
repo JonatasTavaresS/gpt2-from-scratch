@@ -1,0 +1,71 @@
+{
+  "model_name": "moe_active",
+  "checkpoint": "/content/drive/MyDrive/Atividade1_checkpoints/moe_active_final.pt",
+  "docs_analyzed": 300,
+  "layer_balance": [
+    {
+      "layer": 0,
+      "expert_pct": [
+        13.26,
+        11.1,
+        11.07,
+        13.52,
+        12.91,
+        12.29,
+        14.17,
+        11.68
+      ],
+      "normalized_entropy": 0.9982,
+      "min_pct": 11.07,
+      "max_pct": 14.17
+    },
+    {
+      "layer": 1,
+      "expert_pct": [
+        12.41,
+        12.22,
+        14.72,
+        12.05,
+        11.71,
+        8.97,
+        12.58,
+        15.35
+      ],
+      "normalized_entropy": 0.9948,
+      "min_pct": 8.97,
+      "max_pct": 15.35
+    },
+    {
+      "layer": 2,
+      "expert_pct": [
+        12.14,
+        16.48,
+        14.45,
+        12.08,
+        12.28,
+        15.37,
+        7.54,
+        9.66
+      ],
+      "normalized_entropy": 0.9878,
+      "min_pct": 7.54,
+      "max_pct": 16.48
+    },
+    {
+      "layer": 3,
+      "expert_pct": [
+        17.91,
+        16.84,
+        6.46,
+        12.98,
+        7.52,
+        12.1,
+        10.69,
+        15.51
+      ],
+      "normalized_entropy": 0.9753,
+      "min_pct": 6.46,
+      "max_pct": 17.91
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "device": {
+    "device": "cuda",
+    "name": "Tesla T4",
+    "torch_version": "2.14.1+cu130"
+  },
+  "batch_size": 64,
+  "results": [
+    {
+      "cenario": "1_baseline_fp32",
+      "use_amp_fp16": false,
+      "use_flash": false,
+      "use_fused_adamw": false,
+      "use_compile": false,
+      "steps": 200,
+      "warmup_steps": 10,
+      "warmup_time_s": 3.49,
+      "elapsed_s": 57.093,
+      "tokens_per_sec": 57393.7,
+      "peak_memory_mb": 6106.2,
+      "last_loss": 6.1616,
+      "speedup_vs_baseline": 1.0
+    },
+    {
+      "cenario": "2_plus_fp16",
+      "use_amp_fp16": true,
+      "use_flash": false,
+      "use_fused_adamw": false,
+      "use_compile": false,
+      "steps": 200,
+      "warmup_steps": 10,
+      "warmup_time_s": 1.55,
+      "elapsed_s": 28.582,
+      "tokens_per_sec": 114646.4,
+      "peak_memory_mb": 4600.2,
+      "last_loss": 6.2457,
+      "speedup_vs_baseline": 2.0
+    },
+    {
+      "cenario": "3_plus_flash",
+      "use_amp_fp16": true,
+      "use_flash": true,
+      "use_fused_adamw": false,
+      "use_compile": false,
+      "steps": 200,
+      "warmup_steps": 10,
+      "warmup_time_s": 1.53,
+      "elapsed_s": 23.735,
+      "tokens_per_sec": 138055.2,
+      "peak_memory_mb": 4153.2,
+      "last_loss": 6.2,
+      "speedup_vs_baseline": 2.41
+    },
+    {
+      "cenario": "4_plus_fused_adamw",
+      "use_amp_fp16": true,
+      "use_flash": true,
+      "use_fused_adamw": true,
+      "use_compile": false,
+      "steps": 200,
+      "warmup_steps": 10,
+      "warmup_time_s": 1.22,
+      "elapsed_s": 22.875,
+      "tokens_per_sec": 143247.6,
+      "peak_memory_mb": 4153.2,
+      "last_loss": 6.1372,
+      "speedup_vs_baseline": 2.5
+    },
+    {
+      "cenario": "5_all_with_compile",
+      "use_amp_fp16": true,
+      "use_flash": true,
+      "use_fused_adamw": true,
+      "use_compile": true,
+      "steps": 200,
+      "warmup_steps": 10,
+      "warmup_time_s": 34.14,
+      "elapsed_s": 16.336,
+      "tokens_per_sec": 200590.8,
+      "peak_memory_mb": 3801.5,
+      "last_loss": 6.2496,
+      "speedup_vs_baseline": 3.49
+    }
+  ]
+}
