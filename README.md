@@ -36,7 +36,8 @@ Todos os modelos usam o mesmo tokenizador BPE de 16k de referência, mesma semen
 
 ## Hashes SHA-256 dos checkpoints finais
 
-> Checkpoints congelados gerados no treino e prontos para validação no conjunto de teste via `evaluate.py`.
+> Checkpoints finais congelados disponíveis para download em: https://drive.google.com/drive/folders/14QA8Zl5H2xPZppQIf5mobCzNehjuAY4D?usp=sharing  
+> Todos os arquivos abaixo correspondem exatamente aos pesos avaliados e prontos para validação no conjunto de teste via `evaluate.py`.
 
 | Modelo | Arquivo | SHA-256 | BPB (val) | BPB (teste) |
 |---|---|---|---:|---:|
